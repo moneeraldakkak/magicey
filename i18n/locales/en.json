@@ -1,0 +1,91 @@
+{
+  "meta": {
+    "title": "Magicey — Make them stop scrolling.",
+    "description": "Social media and creative agency. AI videos, editing, branding, growth, graphic design, and web development."
+  },
+  "nav": {
+    "about": "About & services",
+    "portfolio": "Portfolio",
+    "contact": "Contact",
+    "language": "Choose language",
+    "home": "Magicey home",
+    "skip": "Skip to content"
+  },
+  "hero": {
+    "eyebrow": "A little strategy. A lot of magic.",
+    "line1": "Make them",
+    "line2": "stop scrolling.",
+    "description": "We turn bold ideas into content, brands, and digital experiences that deserve a second look.",
+    "contact": "Contact us",
+    "portfolio": "Browse our portfolio",
+    "bottom": "Social-first thinking. Lasting impressions.",
+    "explore": "Explore Magicey",
+    "disciplines": "CREATIVE / SOCIAL / DIGITAL"
+  },
+  "about": {
+    "eyebrow": "The creative behind your next move",
+    "title": "Good ideas deserve\ngreat execution.",
+    "intro": "We’re Magicey, a social media and creative agency bringing strategy, storytelling, and design together. From your first brand impression to your next standout video, we help you show up with purpose.",
+    "services": "What we bring to the table",
+    "note": "One creative partner. More possibilities."
+  },
+  "services": {
+    "ai": {
+      "name": "AI Videos",
+      "description": "Imaginative visuals and AI-powered storytelling that bring the hard-to-film to life."
+    },
+    "editing": {
+      "name": "Video Editing",
+      "description": "Sharp cuts, thoughtful pacing, and sound that turn raw footage into a story."
+    },
+    "branding": {
+      "name": "Branding",
+      "description": "Distinctive identities, visual systems, and a consistent voice for your brand."
+    },
+    "growth": {
+      "name": "Social Media Growth",
+      "description": "Content strategy and creative direction built around your audience and goals."
+    },
+    "design": {
+      "name": "Graphic Design",
+      "description": "Campaign visuals and social content made to catch the eye and carry your message."
+    },
+    "web": {
+      "name": "Web Development",
+      "description": "Responsive digital experiences that make your brand feel at home online."
+    }
+  },
+  "portfolio": {
+    "eyebrow": "Ideas in motion",
+    "title": "Made to be watched.",
+    "intro": "A closer look at our creative world. Explore the stories, the details, and the work behind the scroll.",
+    "featured": "Featured",
+    "folders": "Portfolio collections",
+    "more": "See more",
+    "close": "Close window",
+    "back": "Back to videos",
+    "play": "Play {title}",
+    "loading": "Loading our work…",
+    "emptyTitle": "Something worth watching.",
+    "empty": "Our selected work is coming soon. Good stories take a little setting up.",
+    "unavailableTitle": "A brief intermission.",
+    "unavailable": "This collection is unavailable right now. Please try again later.",
+    "playerError": "This video is currently unavailable.",
+    "windowDescription": "More videos from this collection",
+    "videoDescription": "Video player"
+  },
+  "contact": {
+    "eyebrow": "Your next chapter starts here",
+    "title": "Let’s talk about\nyour project.",
+    "description": "A fresh idea, a new direction, or something you can’t stop thinking about. We’d love to hear it.",
+    "email": "Email Magicey",
+    "soon": "Our contact details are coming soon."
+  },
+  "footer": {
+    "description": "Creative thinking. Meaningful content.\nA little Magicey.",
+    "navigation": "Explore",
+    "touch": "Get in touch",
+    "copyright": "© {year} Magicey. All rights reserved.",
+    "tagline": "Made for a world that keeps scrolling."
+  }
+}
