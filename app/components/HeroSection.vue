@@ -10,9 +10,10 @@ const { t } = useI18n()
       <p class="hero-description">{{ t('hero.description') }}</p>
       <div class="hero-actions"><UButton to="#contact" size="xl" class="primary-action">{{ t('hero.contact') }}</UButton><UButton to="#portfolio" size="xl" variant="outline" color="neutral" class="secondary-action" icon="i-lucide-play">{{ t('hero.portfolio') }}</UButton></div>
     </div>
-    <div class="hero-bottom"><span>{{ t('hero.bottom') }}</span><a href="#about" :aria-label="t('hero.explore')"><UIcon name="i-lucide-mouse" /></a><span>{{ t('hero.disciplines') }}</span></div>
+    <div class="hero-bottom"><span>{{ t('hero.bottom') }}</span><span>{{ t('hero.disciplines') }}</span></div>
   </section>
 </template>
+
 
 
 
