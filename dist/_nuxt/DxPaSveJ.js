@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{Bt as e,It as t,Nt as n,Qt as r,Rt as i,Tn as a,st as o,tn as s,xn as c}from"#entry";import{t as l}from"./ALGSYqsF.js";var u={id:`top`},d={class:`skip-link`,href:`#main`},f=e({__name:`default`,setup(e){let{t:f}=o();return(e,o)=>(r(),t(`div`,u,[n(`a`,d,a(c(f)(`nav.skip`)),1),i(l),s(e.$slots,`default`)]))}});export{f as default};

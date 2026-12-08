@@ -1,3 +1,5 @@
+import portfolio from '~/data/portfolio.json'
+
 export type LocalizedText = { en: string; ar: string }
 export interface PortfolioVideo {
   id: string
@@ -9,13 +11,14 @@ export interface PortfolioVideo {
 }
 export interface PortfolioFolder { id: string; label: LocalizedText; videoIds: string[] }
 export const site = {
-  email: '', phone: '', logoIvory: '', logoPlum: '',
-  socials: [] as { label: string; url: string; icon: string }[],
+  logoIvory: '/Vector.svg', logoPlum: '/Vector.svg',
   portfolio: {
-    driveFolderUrl: '',
-    status: 'empty' as 'ready' | 'loading' | 'empty' | 'unavailable',
-    featuredIds: [] as string[],
-    folders: [] as PortfolioFolder[],
-    videos: [] as PortfolioVideo[]
+    driveFolderUrl: 'https://drive.google.com/drive/folders/1WC26mYxlTMAhRhwz0aK0FijLbLWdov4a',
+    status: 'ready' as 'ready' | 'loading' | 'empty' | 'unavailable',
+    featuredIds: portfolio.featuredIds,
+    folders: portfolio.folders as PortfolioFolder[],
+    videos: portfolio.videos as PortfolioVideo[]
   }
 }
+
+

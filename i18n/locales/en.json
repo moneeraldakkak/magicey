@@ -72,13 +72,15 @@
     "unavailable": "This collection is unavailable right now. Please try again later.",
     "playerError": "This video is currently unavailable.",
     "windowDescription": "More videos from this collection",
-    "videoDescription": "Video player"
+    "videoDescription": "Video player",
+    "allWork": "Explore all work on Drive",
+    "watchOnDrive": "Watch on Drive"
   },
   "contact": {
     "eyebrow": "Your next chapter starts here",
     "title": "Let’s talk about\nyour project.",
     "description": "A fresh idea, a new direction, or something you can’t stop thinking about. We’d love to hear it.",
-    "email": "Email Magicey",
+    "whatsapp": "Message us on WhatsApp",
     "soon": "Our contact details are coming soon."
   },
   "footer": {
@@ -89,3 +91,4 @@
     "tagline": "Made for a world that keeps scrolling."
   }
 }
+

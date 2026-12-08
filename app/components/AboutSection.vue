@@ -7,7 +7,7 @@ const services = [
 ]
 </script>
 <template>
-  <section id="about" class="about section-pad">
+  <section id="about" class="about section-pad"><SectionFibers variant="about" />
     <div class="section-wrap">
       <p class="eyebrow">{{ t('about.eyebrow') }}</p>
       <div class="about-intro"><RevealHeading :text="t('about.title')" /><RevealHeading :text="t('about.intro')" intro /></div>
@@ -16,3 +16,4 @@ const services = [
     </div>
   </section>
 </template>
+
