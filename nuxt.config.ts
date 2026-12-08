@@ -8,8 +8,7 @@ export default defineNuxtConfig({
   runtimeConfig: {
     public: {
       contact: {
-        whatsapp: '', email: '', phone: '',
-        instagram: '', tiktok: '', linkedin: '', youtube: ''
+        whatsapp: '', instagram: '', facebook: '', linkedin: ''
       }
     }
   },

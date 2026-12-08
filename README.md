@@ -13,12 +13,9 @@ Contact details come from Nuxt public runtime configuration. Copy `.env.example`
 | Variable | Value |
 | --- | --- |
 | `NUXT_PUBLIC_CONTACT_WHATSAPP` | International WhatsApp number including country code, such as `905551234567`. A leading `+`, spaces, and punctuation are accepted. |
-| `NUXT_PUBLIC_CONTACT_EMAIL` | Footer email address. |
-| `NUXT_PUBLIC_CONTACT_PHONE` | Footer phone number including country code. |
 | `NUXT_PUBLIC_CONTACT_INSTAGRAM` | Full Instagram profile URL. |
-| `NUXT_PUBLIC_CONTACT_TIKTOK` | Full TikTok profile URL. |
+| `NUXT_PUBLIC_CONTACT_FACEBOOK` | Full Facebook profile URL. |
 | `NUXT_PUBLIC_CONTACT_LINKEDIN` | Full LinkedIn profile URL. |
-| `NUXT_PUBLIC_CONTACT_YOUTUBE` | Full YouTube profile URL. |
 
 These values are public website content. `.env` is ignored by Git. Static generation reads them during `npm run build`; regenerate the site after changing them. The shared header/footer logo is `public/Vector.svg` and the favicon is `public/favicon.svg`.
 
