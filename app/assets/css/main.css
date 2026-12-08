@@ -132,7 +132,7 @@ h1,h2,h3,.heading-reveal .scroll-reveal-text,.portfolio-card-copy strong{font-fa
 .site-loading{overflow:hidden}
 .brand-splash{position:fixed;inset:0;z-index:1000;display:grid;place-items:center;background:#1D1927;transition:opacity 900ms ease,filter 900ms ease;pointer-events:all}
 .splash-logo{width:clamp(110px,16vw,200px);height:auto;overflow:visible}
-.splash-logo path{stroke-dasharray:1;stroke-dashoffset:1;animation:brand-draw 1.4s cubic-bezier(.4,0,.2,1) forwards}
+.splash-logo path{stroke-dasharray:1;stroke-dashoffset:1;animation:brand-draw 1.4s cubic-bezier(.4,0,.2,1) infinite alternate}
 .brand-splash.is-leaving{opacity:0;filter:blur(14px);pointer-events:none}
 .site-content{opacity:0;transition:opacity 1s ease}.site-content.is-ready{opacity:1}
 @keyframes brand-draw{to{stroke-dashoffset:0}}
@@ -140,7 +140,7 @@ h1,h2,h3,.heading-reveal .scroll-reveal-text,.portfolio-card-copy strong{font-fa
 
 .explorer-window[data-window-transitioning] .mac-drag-bar,.explorer-window[data-window-transitioning] .window-resize-handles{pointer-events:none}
 .window-dock-restore:disabled{cursor:default;opacity:.65}
-.navbar .brand img{width:60px;height:42px}
+.navbar .brand img{width:48px;height:34px}
 .portfolio-wall{height:clamp(430px,52vw,660px);position:relative;isolation:isolate;overflow:hidden;border-radius:20px}
 .portfolio-wall-placeholder{height:100%;background:radial-gradient(ellipse,#7361ab18,transparent 70%)}
 .portfolio-wall-controls{display:flex;justify-content:flex-end;margin-top:6px}
@@ -157,3 +157,4 @@ h1,h2,h3,.heading-reveal .scroll-reveal-text,.portfolio-card-copy strong{font-fa
 .portfolio-browser-main{display:flex;flex-direction:column;flex:1;min-width:0;min-height:0}.portfolio-browser-list-heading{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 24px;border-bottom:1px solid #ebe7db12;font-size:11px;color:#aaa3b6}.portfolio-browser-files{flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;padding:8px 12px;scrollbar-width:thin;scrollbar-color:#7361ab60 transparent}.portfolio-file-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}.portfolio-file{display:flex;align-items:center;gap:16px;width:100%;min-width:0;text-align:start;padding:12px;border-bottom:1px solid #ebe7db0c;cursor:pointer;border-radius:8px}.portfolio-file:hover,.portfolio-file:focus-visible{background:#ebe7db0b}.portfolio-file-cover{width:64px;height:52px;overflow:hidden;border-radius:7px;flex-shrink:0;background:#15111d}.portfolio-file-cover img{display:block;width:100%;height:100%;object-fit:cover}.portfolio-file-info{display:flex;flex-direction:column;gap:4px;min-width:0;flex:1}.portfolio-file-info strong{font-size:14px;font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.portfolio-file-info>span{font-size:11px;color:#aaa3b6}.portfolio-file-play{display:grid;place-items:center;width:32px;height:32px;border:1px solid #ebe7db25;border-radius:50%;color:var(--mint);font-size:15px;flex-shrink:0}.portfolio-browser-status{display:flex;justify-content:space-between;gap:16px;padding:12px 24px;border-top:1px solid #ebe7db18;background:#1d192733;font-size:11px;color:#aaa3b6}.portfolio-browser-empty{padding:60px 24px;text-align:center;color:#c0bacb}
 [dir=rtl] .portfolio-browser-sidebar,[dir=rtl] .portfolio-browser-main{direction:rtl}
 @media(max-width:650px){.portfolio-browser{height:680px;max-height:90dvh}.portfolio-browser-toolbar{padding:16px;gap:14px;min-height:58px}.portfolio-browser-location{gap:7px}.portfolio-browser-location h2{font-size:12px}.portfolio-browser-location strong{font-size:11px}.portfolio-browser-body{flex-direction:column}.portfolio-browser-sidebar{width:100%;padding:14px 12px 10px;border-right:0;border-bottom:1px solid #ebe7db18;overflow:visible}.portfolio-browser-sidebar>p{padding:0 4px 8px}.portfolio-browser-folders{flex-direction:row;overflow-x:auto;gap:6px;padding:3px 4px 8px;scrollbar-width:thin;scrollbar-color:#7361ab60 transparent}.portfolio-browser-folders button{flex:0 0 auto;font-size:12px;gap:8px;padding:10px;min-height:42px}.portfolio-browser-folders button>.iconify{font-size:20px}.portfolio-browser-files{padding:4px 6px}.portfolio-browser-list-heading{padding:12px 16px}.portfolio-file{gap:12px;padding:10px}.portfolio-file-info strong{font-size:12px}.portfolio-file-cover{width:52px;height:46px}.portfolio-browser-status{padding:10px 14px;font-size:10px}.portfolio-browser-status>span:first-child{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}}
+
